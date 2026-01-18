@@ -1,17 +1,75 @@
-# React + Vite
+Todo App (React)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and modern Todo application built with React.js that helps users manage their daily tasks efficiently. This project demonstrates fundamental React concepts such as components, state management, props, and event handling.
 
-Currently, two official plugins are available:
+Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Add new tasks
 
-## React Compiler
+Edit existing tasks
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Delete tasks
 
-## Expanding the ESLint configuration
+Mark tasks as completed
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# Todo-List
+Clean and user-friendly UI
+
+Fully responsive design
+
+Technologies Used
+
+React.js
+
+JavaScript (ES6+)
+
+HTML5
+
+CSS3
+
+How to Run the Project
+
+Clone this repository to your local machine:
+
+git clone https://github.com/your-username/your-repo-name.git
+
+
+Navigate to the project directory:
+
+cd your-repo-name
+
+
+Install dependencies:
+
+npm install
+
+
+Run the project:
+
+npm start
+
+
+Open your browser and go to:
+
+http://localhost:3000
+
+Project Purpose
+
+This project was created to practice React fundamentals, especially component-based architecture and state management. It is suitable for beginners who want to learn how React works in real-world applications.
+
+Future Improvements
+
+Add local storage to persist tasks
+
+Add authentication system
+
+Integrate a backend (Node.js or Laravel)
+
+Add task priority and categories
+
+Author
+
+Majedul Islam
+Computer Science and Engineering (CSE)
+Daffodil International University
+
+If you want, tell me your GitHub repo link, and I can tailor this exactly to your project (folder names, features, screenshots, etc.).
