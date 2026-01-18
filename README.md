@@ -30,7 +30,7 @@ How to Run the Project
 
 Clone this repository to your local machine:
 
-git clone https://github.com/your-username/your-repo-name.git
+git clone https://github.com/majedul0/Todo-List/
 
 
 Navigate to the project directory:
@@ -69,7 +69,4 @@ Add task priority and categories
 Author
 
 Majedul Islam
-Computer Science and Engineering (CSE)
-Daffodil International University
 
-If you want, tell me your GitHub repo link, and I can tailor this exactly to your project (folder names, features, screenshots, etc.).
